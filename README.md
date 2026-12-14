@@ -10,3 +10,12 @@ at Hubei University of Technology.
 - Learn repository management.
 - Practice branching and commits.
 - Understand collaboration through pull requests.
+## GitHub Skills Practiced
+
+During this internship, I am practicing the following GitHub skills:
+
+- Creating and managing repositories.
+- Creating and switching branches.
+- Making commits.
+- Creating and merging pull requests.
+- Managing issues.
